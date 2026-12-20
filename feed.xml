@@ -5,12 +5,24 @@
     <link>https://qiebo.github.io/knowledge-podcast-feed/</link>
     <description>用简洁的普通话讲清复杂思想与新发现。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 19 Dec 2026 05:48:11 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:14:37 +0000</lastBuildDate>
     <atom:link href="https://qiebo.github.io/knowledge-podcast-feed/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>私人认知播客</itunes:author>
     <itunes:summary>用简洁的普通话讲清复杂思想与新发现。</itunes:summary>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>cue 第9期｜睡意不只是一只油箱：果蝇脑里的睡眠振荡器</title>
+      <link>https://qiebo.github.io/knowledge-podcast-feed/audio/episode-009.mp3</link>
+      <description>困意常被想象成慢慢加满的油箱。但一项 2026 年果蝇研究发现，睡眠控制神经元像一组互相制衡的节拍器：即使动物清醒，它们也在摆动；睡眠需求越高，慢波越强；把类似节律重放出来，还能促进睡眠。这项研究把问题从“睡意累积了多少”推进到“神经系统怎样传递这份睡眠压力”，同时也划清了它与人类睡眠的边界。</description>
+      <itunes:summary>困意常被想象成慢慢加满的油箱。但一项 2026 年果蝇研究发现，睡眠控制神经元像一组互相制衡的节拍器：即使动物清醒，它们也在摆动；睡眠需求越高，慢波越强；把类似节律重放出来，还能促进睡眠。这项研究把问题从“睡意累积了多少”推进到“神经系统怎样传递这份睡眠压力”，同时也划清了它与人类睡眠的边界。</itunes:summary>
+      <enclosure url="https://qiebo.github.io/knowledge-podcast-feed/audio/episode-009.mp3" length="13523757" type="audio/mpeg" />
+      <guid isPermaLink="false">https://qiebo.github.io/knowledge-podcast-feed/audio/episode-009.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 +0800</pubDate>
+      <itunes:episode>9</itunes:episode>
+      <itunes:duration>14:05</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>cue 第8期｜DNA可以有八个字母，但关键是生命机器读不读得懂？</title>
       <link>https://qiebo.github.io/knowledge-podcast-feed/audio/episode-008.mp3</link>
