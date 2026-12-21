@@ -5,12 +5,24 @@
     <link>https://qiebo.github.io/knowledge-podcast-feed/</link>
     <description>用简洁的普通话讲清复杂思想与新发现。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 20 Dec 2026 00:14:37 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:10:41 +0000</lastBuildDate>
     <atom:link href="https://qiebo.github.io/knowledge-podcast-feed/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>私人认知播客</itunes:author>
     <itunes:summary>用简洁的普通话讲清复杂思想与新发现。</itunes:summary>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>cue 第10期｜基因没有唯一排行榜：重要性与特异性</title>
+      <link>https://qiebo.github.io/knowledge-podcast-feed/audio/episode-010.mp3</link>
+      <description>同一个性状，为什么两种遗传学方法会给出两份不同的“关键基因”名单？一项分析英国生物样本库 209 项定量性状的研究提出，基因的“影响有多大”和“影响有多专一”是两种不同价值。研究还发现，基因长度与变异频率的随机起伏会左右排行榜。理解这两种尺度，能避免把统计显著性误当成基因的生物学重要性。</description>
+      <itunes:summary>同一个性状，为什么两种遗传学方法会给出两份不同的“关键基因”名单？一项分析英国生物样本库 209 项定量性状的研究提出，基因的“影响有多大”和“影响有多专一”是两种不同价值。研究还发现，基因长度与变异频率的随机起伏会左右排行榜。理解这两种尺度，能避免把统计显著性误当成基因的生物学重要性。</itunes:summary>
+      <enclosure url="https://qiebo.github.io/knowledge-podcast-feed/audio/episode-010.mp3" length="10131885" type="audio/mpeg" />
+      <guid isPermaLink="false">https://qiebo.github.io/knowledge-podcast-feed/audio/episode-010.mp3</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0800</pubDate>
+      <itunes:episode>10</itunes:episode>
+      <itunes:duration>10:33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>cue 第9期｜睡意不只是一只油箱：果蝇脑里的睡眠振荡器</title>
       <link>https://qiebo.github.io/knowledge-podcast-feed/audio/episode-009.mp3</link>
