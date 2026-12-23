@@ -5,12 +5,24 @@
     <link>https://qiebo.github.io/knowledge-podcast-feed/</link>
     <description>用简洁的普通话讲清复杂思想与新发现。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:10:58 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:12:21 +0000</lastBuildDate>
     <atom:link href="https://qiebo.github.io/knowledge-podcast-feed/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>私人认知播客</itunes:author>
     <itunes:summary>用简洁的普通话讲清复杂思想与新发现。</itunes:summary>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>cue 第12期｜AI 让证明变多之后，数学真正稀缺什么？</title>
+      <link>https://qiebo.github.io/knowledge-podcast-feed/audio/episode-012.mp3</link>
+      <description>2026 年一项发表于《科学》的研究，用 AI 与 Lean 证明系统的循环搜索，解决了部分已形式化的开放数学问题。它说明机器证明并非只是写出流畅的答案：每一步都要过形式检查。但“证明通过”不等于题目翻译无误，也不等于人类已经理解结果。证明变多之后，数学里真正稀缺的可能转向问题选择、解释和理解。</description>
+      <itunes:summary>2026 年一项发表于《科学》的研究，用 AI 与 Lean 证明系统的循环搜索，解决了部分已形式化的开放数学问题。它说明机器证明并非只是写出流畅的答案：每一步都要过形式检查。但“证明通过”不等于题目翻译无误，也不等于人类已经理解结果。证明变多之后，数学里真正稀缺的可能转向问题选择、解释和理解。</itunes:summary>
+      <enclosure url="https://qiebo.github.io/knowledge-podcast-feed/audio/episode-012.mp3" length="14650574" type="audio/mpeg" />
+      <guid isPermaLink="false">https://qiebo.github.io/knowledge-podcast-feed/audio/episode-012.mp3</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0800</pubDate>
+      <itunes:episode>12</itunes:episode>
+      <itunes:duration>15:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>cue 第11期｜意识理论第一次约定怎么输，为什么仍没赢家</title>
       <link>https://qiebo.github.io/knowledge-podcast-feed/audio/episode-011.mp3</link>
