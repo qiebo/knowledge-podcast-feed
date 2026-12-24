@@ -5,12 +5,24 @@
     <link>https://qiebo.github.io/knowledge-podcast-feed/</link>
     <description>用简洁的普通话讲清复杂思想与新发现。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:12:21 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:16:10 +0000</lastBuildDate>
     <atom:link href="https://qiebo.github.io/knowledge-podcast-feed/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>私人认知播客</itunes:author>
     <itunes:summary>用简洁的普通话讲清复杂思想与新发现。</itunes:summary>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>cue 第13期｜火山的冷却，怎样比火山灰活得更久？</title>
+      <link>https://qiebo.github.io/knowledge-podcast-feed/audio/episode-013.mp3</link>
+      <description>火山气溶胶在平流层通常只停留两三年，古气候冷事件却可能延续数十年乃至更久。2026 年全新世研究发现，大型喷发与冰川推进的年代存在显著关联；海冰—海洋反馈可能把短时扰动接力下去。关键不是火山灰飘了几百年，而是气候系统有自己的慢时间尺度。</description>
+      <itunes:summary>火山气溶胶在平流层通常只停留两三年，古气候冷事件却可能延续数十年乃至更久。2026 年全新世研究发现，大型喷发与冰川推进的年代存在显著关联；海冰—海洋反馈可能把短时扰动接力下去。关键不是火山灰飘了几百年，而是气候系统有自己的慢时间尺度。</itunes:summary>
+      <enclosure url="https://qiebo.github.io/knowledge-podcast-feed/audio/episode-013.mp3" length="12352624" type="audio/mpeg" />
+      <guid isPermaLink="false">https://qiebo.github.io/knowledge-podcast-feed/audio/episode-013.mp3</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 +0800</pubDate>
+      <itunes:episode>13</itunes:episode>
+      <itunes:duration>12:52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>cue 第12期｜AI 让证明变多之后，数学真正稀缺什么？</title>
       <link>https://qiebo.github.io/knowledge-podcast-feed/audio/episode-012.mp3</link>
