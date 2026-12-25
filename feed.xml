@@ -5,12 +5,24 @@
     <link>https://qiebo.github.io/knowledge-podcast-feed/</link>
     <description>用简洁的普通话讲清复杂思想与新发现。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:16:10 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:12:53 +0000</lastBuildDate>
     <atom:link href="https://qiebo.github.io/knowledge-podcast-feed/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>私人认知播客</itunes:author>
     <itunes:summary>用简洁的普通话讲清复杂思想与新发现。</itunes:summary>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>cue 第14期｜反馈会让人更会选吗？风险偏好先于结果改变</title>
+      <link>https://qiebo.github.io/knowledge-podcast-feed/audio/episode-014.mp3</link>
+      <description>我们常以为，看见结果就会学得更好。七项风险选择实验却发现：有反馈时，参与者更常选择风险选项，但并没有更常选期望值较高的方案；而在部分实验里，光是知道之后会看到结果，第一笔选择就已改变。反馈不只提供信息，也可能改变态度。复盘时要分清：我学到了新的概率，还是只是对结果产生了好奇、后悔或兴奋？</description>
+      <itunes:summary>我们常以为，看见结果就会学得更好。七项风险选择实验却发现：有反馈时，参与者更常选择风险选项，但并没有更常选期望值较高的方案；而在部分实验里，光是知道之后会看到结果，第一笔选择就已改变。反馈不只提供信息，也可能改变态度。复盘时要分清：我学到了新的概率，还是只是对结果产生了好奇、后悔或兴奋？</itunes:summary>
+      <enclosure url="https://qiebo.github.io/knowledge-podcast-feed/audio/episode-014.mp3" length="7281837" type="audio/mpeg" />
+      <guid isPermaLink="false">https://qiebo.github.io/knowledge-podcast-feed/audio/episode-014.mp3</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0800</pubDate>
+      <itunes:episode>14</itunes:episode>
+      <itunes:duration>07:35</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>cue 第13期｜火山的冷却，怎样比火山灰活得更久？</title>
       <link>https://qiebo.github.io/knowledge-podcast-feed/audio/episode-013.mp3</link>
