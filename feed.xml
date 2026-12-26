@@ -5,12 +5,24 @@
     <link>https://qiebo.github.io/knowledge-podcast-feed/</link>
     <description>用简洁的普通话讲清复杂思想与新发现。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:12:53 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:17:15 +0000</lastBuildDate>
     <atom:link href="https://qiebo.github.io/knowledge-podcast-feed/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>私人认知播客</itunes:author>
     <itunes:summary>用简洁的普通话讲清复杂思想与新发现。</itunes:summary>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>cue 第15期｜语言的正向偏差，可能先是安全偏差</title>
+      <link>https://qiebo.github.io/knowledge-podcast-feed/audio/episode-015.mp3</link>
+      <description>我们常以为语言偏向“积极”，是在说人们更快乐。2026 年一项英语语料研究提出另一种解释：正向词的优势可能有一部分来自“安全”这条轴，而不只是情绪愉悦。论文提出力量、危险、结构的新框架；但它分析的是英语词典和文本，不是大脑机制，也不能代表所有语言。</description>
+      <itunes:summary>我们常以为语言偏向“积极”，是在说人们更快乐。2026 年一项英语语料研究提出另一种解释：正向词的优势可能有一部分来自“安全”这条轴，而不只是情绪愉悦。论文提出力量、危险、结构的新框架；但它分析的是英语词典和文本，不是大脑机制，也不能代表所有语言。</itunes:summary>
+      <enclosure url="https://qiebo.github.io/knowledge-podcast-feed/audio/episode-015.mp3" length="12626733" type="audio/mpeg" />
+      <guid isPermaLink="false">https://qiebo.github.io/knowledge-podcast-feed/audio/episode-015.mp3</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 +0800</pubDate>
+      <itunes:episode>15</itunes:episode>
+      <itunes:duration>13:09</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>cue 第14期｜反馈会让人更会选吗？风险偏好先于结果改变</title>
       <link>https://qiebo.github.io/knowledge-podcast-feed/audio/episode-014.mp3</link>
