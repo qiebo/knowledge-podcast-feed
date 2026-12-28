@@ -5,12 +5,24 @@
     <link>https://qiebo.github.io/knowledge-podcast-feed/</link>
     <description>用简洁的普通话讲清复杂思想与新发现。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 27 Dec 2026 00:12:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:12:26 +0000</lastBuildDate>
     <atom:link href="https://qiebo.github.io/knowledge-podcast-feed/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>私人认知播客</itunes:author>
     <itunes:summary>用简洁的普通话讲清复杂思想与新发现。</itunes:summary>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>cue 第17期｜大脑会把数据的复杂度往中间拽</title>
+      <link>https://qiebo.github.io/knowledge-podcast-feed/audio/episode-017.mp3</link>
+      <description>八项实验显示，人们能大致抓住数据的总体分布，却常把单峰数据拆成多个簇、把多峰数据压得更简单。节目解释这种“复杂度往中间拉”的偏差能说明什么，也划清它不能证明什么。</description>
+      <itunes:summary>八项实验显示，人们能大致抓住数据的总体分布，却常把单峰数据拆成多个簇、把多峰数据压得更简单。节目解释这种“复杂度往中间拉”的偏差能说明什么，也划清它不能证明什么。</itunes:summary>
+      <enclosure url="https://qiebo.github.io/knowledge-podcast-feed/audio/episode-017.mp3" length="10346270" type="audio/mpeg" />
+      <guid isPermaLink="false">https://qiebo.github.io/knowledge-podcast-feed/audio/episode-017.mp3</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 +0800</pubDate>
+      <itunes:episode>17</itunes:episode>
+      <itunes:duration>10:46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>cue 第16期｜社交媒体让人更糊涂？先检查你的信息流</title>
       <link>https://qiebo.github.io/knowledge-podcast-feed/audio/episode-016.mp3</link>
