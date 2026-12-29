@@ -5,12 +5,24 @@
     <link>https://qiebo.github.io/knowledge-podcast-feed/</link>
     <description>用简洁的普通话讲清复杂思想与新发现。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 28 Dec 2026 00:12:26 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:19:49 +0000</lastBuildDate>
     <atom:link href="https://qiebo.github.io/knowledge-podcast-feed/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>私人认知播客</itunes:author>
     <itunes:summary>用简洁的普通话讲清复杂思想与新发现。</itunes:summary>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>cue 第18期｜倾听能让人更喜欢你，却未必更赞同你</title>
+      <link>https://qiebo.github.io/knowledge-podcast-feed/audio/episode-018.mp3</link>
+      <description>“好好倾听就能说服对方”常被当成沟通秘诀。一项预注册的美国现场实验把倾听与个人叙事拆开测试：倾听让对话者更感到被尊重、少一些防御，却没有让叙事更能改变立场。本期讲清这两种效果为什么要分开看，以及研究能说明到哪里。</description>
+      <itunes:summary>“好好倾听就能说服对方”常被当成沟通秘诀。一项预注册的美国现场实验把倾听与个人叙事拆开测试：倾听让对话者更感到被尊重、少一些防御，却没有让叙事更能改变立场。本期讲清这两种效果为什么要分开看，以及研究能说明到哪里。</itunes:summary>
+      <enclosure url="https://qiebo.github.io/knowledge-podcast-feed/audio/episode-018.mp3" length="12314925" type="audio/mpeg" />
+      <guid isPermaLink="false">https://qiebo.github.io/knowledge-podcast-feed/audio/episode-018.mp3</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 +0800</pubDate>
+      <itunes:episode>18</itunes:episode>
+      <itunes:duration>12:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>cue 第17期｜大脑会把数据的复杂度往中间拽</title>
       <link>https://qiebo.github.io/knowledge-podcast-feed/audio/episode-017.mp3</link>
