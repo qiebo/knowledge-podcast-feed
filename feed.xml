@@ -5,12 +5,24 @@
     <link>https://qiebo.github.io/knowledge-podcast-feed/</link>
     <description>用简洁的普通话讲清复杂思想与新发现。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 29 Dec 2026 00:19:49 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 00:15:30 +0000</lastBuildDate>
     <atom:link href="https://qiebo.github.io/knowledge-podcast-feed/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>私人认知播客</itunes:author>
     <itunes:summary>用简洁的普通话讲清复杂思想与新发现。</itunes:summary>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>cue 第19期｜你选得越多，真的越喜欢吗？</title>
+      <link>https://qiebo.github.io/knowledge-podcast-feed/audio/episode-019.mp3</link>
+      <description>我们常把反复选择看成偏好的证据。但一项研究发现，在受控的奖励学习任务里，学习阶段选得更多的选项，之后在跨情境比较中也更容易胜出，并被评得更有价值。它提示选择次数可能不只是记录偏好，也可能成为后来选择的一部分；实验范围仍限于简单任务，不能直接证明现实消费或习惯都是这样形成的。</description>
+      <itunes:summary>我们常把反复选择看成偏好的证据。但一项研究发现，在受控的奖励学习任务里，学习阶段选得更多的选项，之后在跨情境比较中也更容易胜出，并被评得更有价值。它提示选择次数可能不只是记录偏好，也可能成为后来选择的一部分；实验范围仍限于简单任务，不能直接证明现实消费或习惯都是这样形成的。</itunes:summary>
+      <enclosure url="https://qiebo.github.io/knowledge-podcast-feed/audio/episode-019.mp3" length="14572845" type="audio/mpeg" />
+      <guid isPermaLink="false">https://qiebo.github.io/knowledge-podcast-feed/audio/episode-019.mp3</guid>
+      <pubDate>Sat, 02 Jan 2027 12:00:00 +0800</pubDate>
+      <itunes:episode>19</itunes:episode>
+      <itunes:duration>15:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>cue 第18期｜倾听能让人更喜欢你，却未必更赞同你</title>
       <link>https://qiebo.github.io/knowledge-podcast-feed/audio/episode-018.mp3</link>
